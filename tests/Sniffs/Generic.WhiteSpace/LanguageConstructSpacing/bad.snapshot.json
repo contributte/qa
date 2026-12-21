@@ -13,49 +13,49 @@
                     "column": 3,
                     "type": "ERROR",
                     "source": "Generic.WhiteSpace.LanguageConstructSpacing.IncorrectSingle",
-                    "message": "Language constructs must be followed by a single space; expected 1 space but found \"\u001b[30;1m\u00b7\u001b[0m\u001b[30;1m\u00b7\u001b[0m\""
+                    "message": "Language constructs must be followed by a single space; expected 1 space but found 2 spaces"
                 },
                 {
                     "line": 10,
                     "column": 3,
                     "type": "ERROR",
                     "source": "Generic.WhiteSpace.LanguageConstructSpacing.IncorrectSingle",
-                    "message": "Language constructs must be followed by a single space; expected 1 space but found \"\u001b[30;1m\u00b7\u001b[0m\u001b[30;1m\u00b7\u001b[0m\u001b[30;1m\u00b7\u001b[0m\""
+                    "message": "Language constructs must be followed by a single space; expected 1 space but found 3 spaces"
                 },
                 {
                     "line": 11,
                     "column": 3,
                     "type": "ERROR",
                     "source": "Generic.WhiteSpace.LanguageConstructSpacing.IncorrectSingle",
-                    "message": "Language constructs must be followed by a single space; expected 1 space but found \"\u001b[30;1m\u00b7\u001b[0m\u001b[30;1m\u00b7\u001b[0m\""
+                    "message": "Language constructs must be followed by a single space; expected 1 space but found 2 spaces"
                 },
                 {
                     "line": 13,
                     "column": 3,
                     "type": "ERROR",
                     "source": "Generic.WhiteSpace.LanguageConstructSpacing.IncorrectSingle",
-                    "message": "Language constructs must be followed by a single space; expected 1 space but found \"\u001b[30;1m\u00b7\u001b[0m\u001b[30;1m\u00b7\u001b[0m\""
+                    "message": "Language constructs must be followed by a single space; expected 1 space but found 2 spaces"
                 },
                 {
                     "line": 14,
                     "column": 3,
                     "type": "ERROR",
                     "source": "Generic.WhiteSpace.LanguageConstructSpacing.IncorrectSingle",
-                    "message": "Language constructs must be followed by a single space; expected 1 space but found \"\u001b[30;1m\u00b7\u001b[0m\u001b[30;1m\u00b7\u001b[0m\u001b[30;1m\u00b7\u001b[0m\""
+                    "message": "Language constructs must be followed by a single space; expected 1 space but found 3 spaces"
                 },
                 {
                     "line": 15,
                     "column": 3,
                     "type": "ERROR",
                     "source": "Generic.WhiteSpace.LanguageConstructSpacing.IncorrectSingle",
-                    "message": "Language constructs must be followed by a single space; expected 1 space but found \"\u001b[30;1m\u00b7\u001b[0m\u001b[30;1m\u00b7\u001b[0m\""
+                    "message": "Language constructs must be followed by a single space; expected 1 space but found 2 spaces"
                 },
                 {
                     "line": 16,
                     "column": 3,
                     "type": "ERROR",
                     "source": "Generic.WhiteSpace.LanguageConstructSpacing.IncorrectSingle",
-                    "message": "Language constructs must be followed by a single space; expected 1 space but found \"\u001b[30;1m\u00b7\u001b[0m\u001b[30;1m\u00b7\u001b[0m\u001b[30;1m\u00b7\u001b[0m\""
+                    "message": "Language constructs must be followed by a single space; expected 1 space but found 3 spaces"
                 }
             ]
         }

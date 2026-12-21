@@ -72,9 +72,16 @@ final class Codesniffer
 	private static function sanitizePaths(string $message): string
 	{
 		// Replace absolute paths (like /path/to/file.php) with just the filename
-		return preg_replace_callback(
+		$message = preg_replace_callback(
 			'#/[^\s]+/([^\s/]+\.php)#',
 			static fn(array $matches) => $matches[1],
+			$message
+		) ?? $message;
+
+		// Normalize internal sniff exception line numbers across dependency versions
+		return preg_replace(
+			'#sniff on line \d+\.#',
+			'sniff on line <line>.',
 			$message
 		) ?? $message;
 	}

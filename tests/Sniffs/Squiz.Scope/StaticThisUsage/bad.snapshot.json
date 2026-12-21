@@ -13,7 +13,7 @@
                     "column": 3,
                     "type": "ERROR",
                     "source": "Squiz.Scope.StaticThisUsage.Found",
-                    "message": "Usage of \"$this\" in static methods will cause runtime errors"
+                    "message": "Usage of \"$this\" in a static method will cause runtime errors"
                 }
             ]
         }
